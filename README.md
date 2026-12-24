@@ -1,6 +1,6 @@
 # Sur quelle IPO miser ?
 
-Projet de scraping en Python (travail de groupe) : les IPO américaines de 2019 à 2026, à partir de stockanalysis.com.
+Projet de scraping en Python : les IPO américaines de 2019 à 2026, à partir de stockanalysis.com.
 
 | Fichier | Rôle |
 |---|---|
